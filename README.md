@@ -45,5 +45,8 @@ php artisan key:generate
 # 6️⃣ Run migrations
 php artisan migrate
 
+# 7️⃣ (Optional) Install api
+php artisan breeze:install
+
 # 8️⃣ Serve the app
 php artisan serve
